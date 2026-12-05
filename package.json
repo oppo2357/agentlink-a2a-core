@@ -1,0 +1,31 @@
+{
+  "name": "agentlink-a2a-core",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency TypeScript A2A v1.0 AgentCard (RFC 8785 JCS + Ed25519 JWS) and JSON-RPC task server core",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "demo": "npm run build && node dist/demo.js"
+  },
+  "keywords": [
+    "a2a",
+    "agent-to-agent",
+    "ai-agents",
+    "ed25519",
+    "jws",
+    "jcs",
+    "typescript",
+    "zero-dependency"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
