@@ -1,5 +1,7 @@
 # agentlink-a2a-core
 
+[![CI](https://github.com/oppo2357/agentlink-a2a-core/actions/workflows/ci.yml/badge.svg)](https://github.com/oppo2357/agentlink-a2a-core/actions/workflows/ci.yml)
+
 Zero-dependency TypeScript core for **Agent-to-Agent (A2A v1.0)** signed AgentCards (**RFC 8785 JCS + Ed25519 JWS**) and task lifecycle state machines.
 
 - **Interactive Browser Studio (Try Live):** [AgentLink A2A Interactive Studio](https://oppo2357.github.io/neon-forge-arcade/agentlink-a2a/?ref=github-agentlink-a2a-core)
